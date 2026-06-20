@@ -6,6 +6,14 @@ other space-heavy locations before cleanup.
 
 This repository hosts public release artifacts only.
 
+## Screenshots
+
+![MacSweep app overview](screenshots/macsweep-app-overview.png)
+
+![Safe cleanup workflow](screenshots/macsweep-safe-cleanup.jpg)
+
+![Built for developers and everyday Mac users](screenshots/macsweep-developer-everyday.jpg)
+
 ## Download
 
 Latest version: **0.1.0**
